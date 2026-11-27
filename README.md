@@ -2,6 +2,9 @@
 simplify management of students, class schedules, payments and all of the administration that a school necessarily needs.
 
 1. Software Requirements Specification (SRS)
+2. Project Management **Tool:** Jira (Scrum board)
+This project was developed following Agile/Scrum practices.
+
 * MySQL - version 8.0.32
 * IntelliJ IDEA Community Edition 2024 1.4
 * Creating Entity-Relationship (ER) diagrams - MySQL Workbench
