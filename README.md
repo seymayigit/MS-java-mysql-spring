@@ -1,6 +1,7 @@
 # MS-java-mysql-spring
 simplify management of students, class schedules, payments and all of the administration that a school necessarily needs.
 
+1. Software Requirements Specification (SRS)
 * MySQL - version 8.0.32
 * IntelliJ IDEA Community Edition 2024 1.4
 * Creating Entity-Relationship (ER) diagrams - MySQL Workbench
